@@ -1,0 +1,50 @@
+{
+    "business_name":"Rakels bakery",
+    "hero_details": {
+        "slogan":"Freshly Baked Every Single Morning",
+        "slogan_2":"Artisanal breads, flaky croissants, and custom cakes crafted along Katani Road."
+    },
+    "ui":{
+        "primaryColor": "bg-[#ffffe4]",
+        "secondaryColor":"bg-[#DD1C1D]",
+        "highlight":"border-[#FBCF10]",
+        "text_color":"text-[#1A1A24]",
+        "light_text_color":"text-[#f5f5f5]",
+        "hoverHighlight":"border-[#DD1C1D]"
+
+    },
+    "cta_details":{
+        "cta_text":"Order Now",
+        "cta_text_2":"Order via whatsApp"
+    },
+    "text":{
+        "about_text":"Freshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single Morning"
+    },
+    "image_links":{
+        "hero_img":"./assets/hero.jpg",
+        "menu_img":"./assets/menu.png"
+    },
+    "socials":[
+        {
+            "id":"1",
+            "icLabel":"FaInstagram",
+            "name":"Instagram",
+            "link":"https://www.instagram.com/rakels_bakery/",
+            "theme":"text-[#C628F6]"
+        },
+        {
+            "id":"2",
+            "icLabel":"SiGooglemaps",
+            "name":"Google maps",
+            "link": "https://www.google.com/maps/place/RAKEL'S+BAKERY/@-1.3686996,36.9399546,781m/data=!3m2!1e3!4b1!4m6!3m5!1s0x182f0d26e3454ef1:0xd55e9391f36d6530!8m2!3d-1.3686996!4d36.9399546!16s%2Fg%2F11s65_6ql2?hl=en-KE&entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
+            "theme":"text-[#168BE0]"
+        },
+        {
+            "id":"3",
+            "icLabel":"FaWhatsapp",
+            "name":"WhatsApp",
+            "link": "https://wa.me/...",
+            "theme":"text-[#168BE0]"
+        }
+    ]
+}
