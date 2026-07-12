@@ -5,6 +5,7 @@ import hero from './assets/hero.jpg'
 import menu from './assets/menu.png'
 import Card from './components/Card';
 import { FaInstagram } from "react-icons/fa";
+// import SEO from '../../Seo';
 
 function App() {
 
@@ -19,7 +20,10 @@ function App() {
     }
   }
   return (
+  
     <div className={`min-h-screen flex flex-col font-sans antialiased selection:bg-opacity-30 ${data.ui.primaryColor}`}>
+      {/* <SEO /> */}
+
       {/* Navbar */}
       <nav className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between sticky top-0 z-50 backdrop-blur-md bg-opacity-90 shadow-sm transition-all duration-200">
         <h1 className={`font-extrabold uppercase tracking-wider text-xl sm:text-2xl transition-transform duration-200 hover:scale-[1.02] ${data.ui.text_color}`}>
