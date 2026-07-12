@@ -1,5 +1,21 @@
 {
-    "business_name":"Rakels bakery",
+    "business_name":"Rakel's bakery",
+    "business_type":"bakery",
+    "business_details":{
+        "contact":"0700000000",
+        "hours":{
+            "open":"6.00",
+            "close":"22.00"
+        },
+        "coords":{
+            "lat": "-1.3683721162568117", 
+            "long":"36.94006386984342"
+        }
+    },
+    "seo":{
+        "description":"Artisanal breads, flaky croissants, and custom cakes crafted along Katani Road. Order via WhatsApp",
+        "keywords":"bakery in kilimani, custom cakes nairobi, fresh croissants katani road, pastries nairobi"
+    },
     "hero_details": {
         "slogan":"Freshly Baked Every Single Morning",
         "slogan_2":"Artisanal breads, flaky croissants, and custom cakes crafted along Katani Road."
@@ -18,7 +34,7 @@
         "cta_text_2":"Order via whatsApp"
     },
     "text":{
-        "about_text":"Freshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single MorningFreshly Baked Every Single Morning"
+        "about_text":"Welcome to Rakels Bakery, your neighborhood bakery conveniently located along Katani Road. We are passionate about creating fresh, delicious baked goods made with quality ingredients and care. From everyday bread and pastries to custom cakes for life's special moments, we strive to bring warmth, flavor, and smiles to every customer. Whether you're stopping by for a quick treat or celebrating a special occasion, Rakels Bakery is here to make every bite memorable."
     },
     "image_links":{
         "hero_img":"./assets/hero.jpg",
